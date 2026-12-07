@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+      "clause": "quantifiers",
+      "conclusion": "One weak lower bound is asserted for each admissible pair.",
+      "definitions": "The admissible integers embed bijectively in ℕ with the same bounds. Arithmetic functions are computed on ℕ and their values and n are cast to ℝ. All divisions in the inequality are real. For the separate definition of ψ the natural quotient is exact because the product of distinct primes dividing n divides n.",
+      "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+      "quantifiers": "For every integers $k\\geq 1$ and $n\\geq 2$, we have. Swapping the order of two universal, independent ranges preserves the claim.",
+      "scope_and_credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+      "clause": "totient",
+      "conclusion": "The totient power is in x, and the unpowered totient occurs in the inner sums for y and z.",
+      "definitions": "The Euler totient function is denoted by $\\varphi(n)$ and represents the number of integers up to $n$ that are relatively prime to $n$. It satisfies $\\varphi(n)=\\prod_{i=1}^{k}p_{i}^{a_{i}-1}(p_{i}-1)\\,,\\hskip 20.00003pt\\varphi(1)=1\\,.$ Nat.totient n counts the indicated coprime integers. Its natural result is cast to ℝ.",
+      "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+      "quantifiers": "Each clause is evaluated under the same universal bounds n ≥ 2 and k ≥ 1.",
+      "scope_and_credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+      "clause": "dedekind",
+      "conclusion": "The Dedekind power is in y, and the unpowered Dedekind value occurs in the inner sums for x and z.",
+      "definitions": "We also consider the Dedekind psi function, defined multiplicatively by $\\psi(n)=\\prod_{i=1}^{k}p_{i}^{a_{i}-1}(p_{i}+1)\\,,\\hskip 20.00003pt\\psi(1)=1.$ Nat.prod_primeFactors_dvd gives exact division and the distinct prime quotient decreases each nonzero prime exponent by one. The product of p+1 recovers the original function. The target then casts psi with let b : ℝ := psi.",
+      "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+      "quantifiers": "Each clause is evaluated under the same universal bounds n ≥ 2 and k ≥ 1.",
+      "scope_and_credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+      "clause": "divisor-sum",
+      "conclusion": "The divisor-sum power is in z, and the unpowered divisor-sum value occurs in the inner sums for x and y.",
+      "definitions": "Finally, let $\\sigma(n)$ denote the sum-of-divisors function. Its explicit form is given by $\\sigma(n)=\\prod_{i=1}^{k}\\frac{p_{i}^{a_{i}+1}-1}{p_{i}-1}\\,,\\hskip 20.00003pt\\sigma(1)=1\\,.$ ArithmeticFunction.sigma_apply gives a divisor sum of d ^ 1, which expands as the product of the paper’s geometric sums.",
+      "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+      "quantifiers": "Each clause is evaluated under the same universal bounds n ≥ 2 and k ≥ 1.",
+      "scope_and_credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+      "clause": "cyclic-fractions",
+      "conclusion": "The first two original fractions are $\\displaystyle\\frac{\\varphi^{k}(n)\\big(\\psi(n)+\\sigma(n)\\big)}{\\psi^{k}(n)\\big(\\varphi(n)+\\sigma(n)\\big)+\\sigma^{k}(n)\\big(\\varphi(n)+\\psi(n)\\big)}+\\frac{\\psi^{k}(n)\\big(\\varphi(n)+\\sigma(n)\\big)}{\\varphi^{k}(n)\\big(\\psi(n)+\\sigma(n)\\big)+\\sigma^{k}(n)\\big(\\varphi(n)+\\psi(n)\\big)}$. The third is $\\displaystyle+\\frac{\\sigma^{k}(n)\\big(\\varphi(n)+\\psi(n)\\big)}{\\varphi^{k}(n)\\big(\\psi(n)+\\sigma(n)\\big)+\\psi^{k}(n)\\big(\\varphi(n)+\\sigma(n)\\big)}$. The Lean sequence is x/(y+z), y/(x+z), z/(x+y) with positive real denominators.",
+      "definitions": "The three local variables multiply the kth power of one arithmetic function by the unpowered sum of the other two.",
+      "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+      "quantifiers": "Each clause is evaluated under the same universal bounds n ≥ 2 and k ≥ 1.",
+      "scope_and_credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+      "clause": "lower-bound",
+      "conclusion": "$\\displaystyle\\geq\\frac{n(n+1)^{k-1}(n-1)^{k}+(n-1)^{2k}+4n^{2}(n+1)^{2k-2}}{2n^{2}(n+1)^{2k-2}+2n(n+1)^{k-1}(n-1)^{k}}\\,.$ The numerator has the mixed product, the square of (n−1)^k and 4n²(n+1)^{2k−2}. The denominator has 2n²(n+1)^{2k−2} plus twice the mixed product. The Lean ≥ is the paper’s weak lower bound.",
+      "definitions": "let N : ℝ := n casts before N - 1 and the real powers. The exponent expressions k - 1, 2 * k and 2 * k - 2 are natural numbers.",
+      "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12. The first term of the right denominator is strictly positive throughout the domain and the second is also positive.",
+      "quantifiers": "Each clause is evaluated under the same universal bounds n ≥ 2 and k ≥ 1.",
+      "scope_and_credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1b390e6a1c3163e2fceec5f730a4ffd5307c28b93fd60dd95501f7c9c0b7aec8",
+  "repository": "lean4human/L4H-20261207-223448-A1F6-DimitrovUnpoweredInnerRatiosConjecture8",
+  "reviewer_operation": "site-review-1czD8myx2JLoQSTIUFSc8TDzPWdt2htG7qXNTdOyCfg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the frozen README and Target.lean with arXiv:2606.12484v1, §1 and §2. For every integers $k\\geq 1$ and $n\\geq 2$, we have. Section 1 displays the three function definitions used in the single conjecture display. The first display row contains the first and second real fractions, the next row adds the third and the final row gives the weak lower bound. This is the entire Conjecture 8 in §2. The author states a single weak inequality. At k = 1 it specializes to Theorem 6. Conjecture 9 has powers within the pairwise sums and a different right-hand side. The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6). S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+  "source_digest": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da",
+  "target_id": "proposition"
+}
