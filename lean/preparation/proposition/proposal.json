@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every pair of integers n ≥ 2 and k ≥ 1",
+      "id": "quantifiers",
+      "lean_fragment": "∀ n : ℕ, 2 ≤ n → ∀ k : ℕ, 1 ≤ k →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "φ is Euler’s totient",
+      "id": "totient",
+      "lean_fragment": "let a : ℝ := Nat.totient n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "ψ is Dedekind’s function ψ(n) = (n / ∏_{p|n} p) ∏_{p|n}(p+1) over distinct prime divisors p",
+      "id": "dedekind",
+      "lean_fragment": "let psi : ℕ := n / n.primeFactors.prod (fun p => p) * n.primeFactors.prod (fun p => p + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "σ is the sum of the positive divisors",
+      "id": "divisor-sum",
+      "lean_fragment": "let c : ℝ := ArithmeticFunction.sigma 1 n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Let x = a^k · (b + c), y = b^k · (a + c), and z = c^k · (a + b). Then x / (y + z) + y / (x + z) + z / (x + y)",
+      "id": "cyclic-fractions",
+      "lean_fragment": "let x : ℝ := a ^ k * (b + c)\n  let y : ℝ := b ^ k * (a + c)\n  let z : ℝ := c ^ k * (a + b)\n  x / (y + z) + y / (x + z) + z / (x + y)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "≥ (n · (n + 1)^(k - 1) · (n - 1)^k + (n - 1)^(2 · k) + 4 · n^2 · (n + 1)^(2 · k - 2)) / (2 · n^2 · (n + 1)^(2 · k - 2) + 2 · n · (n + 1)^(k - 1) · (n - 1)^k).",
+      "id": "lower-bound",
+      "lean_fragment": "≥\n    (N * (N + 1) ^ (k - 1) * (N - 1) ^ k + (N - 1) ^ (2 * k) + 4 * N ^ 2 * (N + 1) ^ (2 * k - 2)) / (2 * N ^ 2 * (N + 1) ^ (2 * k - 2) + 2 * N * (N + 1) ^ (k - 1) * (N - 1) ^ k)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6f5fc1e2327767a9f4970fadde32beffce143e74",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement makes both quantifier ranges and the unpowered inner sums explicit and preserves the paper’s rational lower bound.",
+      "credit": "S. I. Dimitrov states the unrestricted inequality as Conjecture 8 in arXiv:2606.12484v1. Theorem 6 covers k = 1 in the paper. The full positive proof is the later TrureTuring result at 5946c2135a8058501e3e5253290a7f766ae1443c, with a port of the normalized Nesbitt inequality from Michael Mazur’s Apache-2.0 development with disclosed OpenAI Codex generation.",
+      "motivation": "The conjecture extends the bound of Theorem 6 to all positive exponents on the outside function factors.",
+      "statement": "For every pair of integers n ≥ 2 and k ≥ 1, set a = φ(n), b = ψ(n), and c = σ(n). Let x = a^k · (b + c), y = b^k · (a + c), and z = c^k · (a + b). Then x / (y + z) + y / (x + z) + z / (x + y) ≥ (n · (n + 1)^(k - 1) · (n - 1)^k + (n - 1)^(2 · k) + 4 · n^2 · (n + 1)^(2 · k - 2)) / (2 · n^2 · (n + 1)^(2 · k - 2) + 2 · n · (n + 1)^(k - 1) · (n - 1)^k).",
+      "title": "Dimitrov’s Conjecture 8 on cyclic ratios with unpowered inner sums"
+    },
+    "zh": {
+      "contribution": "形式化明确保留两个整数的完整范围、内层不取幂的和，以及论文给出的分式下界。",
+      "credit": "S. I. Dimitrov 在 arXiv:2606.12484v1 提出猜想 8，并在定理 6 证明 k = 1 的情形。TrureTuring 后续证明了完整范围，其中移植了 Michael Mazur 主导、披露由 OpenAI Codex 实质生成且按 Apache-2.0 发布的归一化 Nesbitt 不等式。",
+      "motivation": "猜想把定理 6 的下界推广到外层函数取任意正整数指数的情形。",
+      "statement": "对任意整数 n ≥ 2、k ≥ 1，令 a = φ(n)、b = ψ(n)、c = σ(n)。取 x = a^k · (b + c)、y = b^k · (a + c)、z = c^k · (a + b)。 则 x / (y + z) + y / (x + z) + z / (x + y) ≥ (n · (n + 1)^(k - 1) · (n - 1)^k + (n - 1)^(2 · k) + 4 · n^2 · (n + 1)^(2 · k - 2)) / (2 · n^2 · (n + 1)^(2 · k - 2) + 2 · n · (n + 1)^(k - 1) · (n - 1)^k)。",
+      "title": "Dimitrov 关于内层和不取幂时的循环比值的猜想 8"
+    }
+  },
+  "repository": "lean4human/L4H-20261207-223448-A1F6-DimitrovUnpoweredInnerRatiosConjecture8",
+  "review_scope": {
+    "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+    "correspondence": {
+      "conclusion": "With x = φ(n)^k(ψ(n)+σ(n)), y = ψ(n)^k(φ(n)+σ(n)) and z = σ(n)^k(φ(n)+ψ(n)), the paper bounds x/(y+z) + y/(x+z) + z/(x+y) from below by its single displayed rational expression.",
+      "correspondence": "The frozen README abbreviates the three numerators as x, y and z. Their expansions and the three complementary denominators reproduce the three original fractions. Lean preserves the inequality direction and every coefficient, exponent and term of the bound.",
+      "definitions": "Section 1 uses the canonical factorization n = ∏ pᵢ^{aᵢ}. Nat.totient counts relatively prime positive integers up to n. The quotient n / ∏ pᵢ equals ∏ pᵢ^{aᵢ−1}, so the Lean finite product for ψ multiplies by the paper’s ∏(pᵢ+1). ArithmeticFunction.sigma 1 is ∑_{d∣n} d, the product of prime-power geometric sums in the paper.",
+      "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+      "reviewer": "site-review-1czD8myx2JLoQSTIUFSc8TDzPWdt2htG7qXNTdOyCfg",
+      "scope": "This is the entire Conjecture 8 in §2. The author states a single weak inequality. At k = 1 it specializes to Theorem 6. Conjecture 9 has powers within the pairwise sums and a different right-hand side.",
+      "source_statement": "S. I. Dimitrov, arXiv:2606.12484v1, §2, Conjecture 8, display S2.Ex30–S2.Ex32."
+    },
+    "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+    "domains": "The admissible integers embed bijectively in ℕ with the same bounds. Arithmetic functions are computed on ℕ and their values and n are cast to ℝ. All divisions in the inequality are real. For the separate definition of ψ the natural quotient is exact because the product of distinct primes dividing n divides n.",
+    "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+    "preparer": "site-publication-6f5fc1e2327767a9f4970fadde32beffce143e74",
+    "reviewer": "site-review-1czD8myx2JLoQSTIUFSc8TDzPWdt2htG7qXNTdOyCfg",
+    "source_sha256": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da",
+    "target_digest": "3b05348c5e9d80a82dd0861c9f9f5a077aeb01837ea731b1390d51bf8a1f7b78"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "S. I. Dimitrov"
+    ],
+    "locator": "arXiv:2606.12484v1, §2, Conjecture 8.",
+    "path": "README.md",
+    "prior_credit": "S. I. Dimitrov proposed Conjecture 8. Theorem 6 gives k = 1 after simplifying the right-hand side. TrureTuring’s DimitrovNesbittC8.result proves the full range of the original conjecture. Its proof uses the normalized Nesbitt inequality from the Apache-2.0 development directed by Michael Mazur with substantive OpenAI Codex generation.",
+    "revision": "6f5fc1e2327767a9f4970fadde32beffce143e74",
+    "sha256": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da"
+  },
+  "source_digest": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da",
+  "sources": {
+    "README.md": {
+      "sha256": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : ℕ, 2 ≤ n → ∀ k : ℕ, 1 ≤ k →\n  let psi : ℕ := n / n.primeFactors.prod (fun p => p) * n.primeFactors.prod (fun p => p + 1)\n  let a : ℝ := Nat.totient n\n  let b : ℝ := psi\n  let c : ℝ := ArithmeticFunction.sigma 1 n\n  let N : ℝ := n\n  let x : ℝ := a ^ k * (b + c)\n  let y : ℝ := b ^ k * (a + c)\n  let z : ℝ := c ^ k * (a + b)\n  x / (y + z) + y / (x + z) + z / (x + y) ≥\n    (N * (N + 1) ^ (k - 1) * (N - 1) ^ k + (N - 1) ^ (2 * k) + 4 * N ^ 2 * (N + 1) ^ (2 * k - 2)) / (2 * N ^ 2 * (N + 1) ^ (2 * k - 2) + 2 * N * (N + 1) ^ (k - 1) * (N - 1) ^ k)\n)\n",
+    "state": "preparing",
+    "target_digest": "3b05348c5e9d80a82dd0861c9f9f5a077aeb01837ea731b1390d51bf8a1f7b78"
+  },
+  "target_id": "proposition"
+}

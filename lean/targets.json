@@ -24,6 +24,30 @@
           "value": "这个下界对任意允许的 n 和指数 k 统一约束内层和不取幂时的循环比值。"
         }
       },
+      "review": {
+        "boundary_cases": "The original bounds include composite n, n = 2 and k = 1. The exponent subtractions are exact on this domain. For k = 1, the right side becomes (6n²−3n+1)/(2n(2n−1)) and the three summands are those in Theorem 6, equation (6).",
+        "correspondence": {
+          "conclusion": "With x = φ(n)^k(ψ(n)+σ(n)), y = ψ(n)^k(φ(n)+σ(n)) and z = σ(n)^k(φ(n)+ψ(n)), the paper bounds x/(y+z) + y/(x+z) + z/(x+y) from below by its single displayed rational expression.",
+          "correspondence": "The frozen README abbreviates the three numerators as x, y and z. Their expansions and the three complementary denominators reproduce the three original fractions. Lean preserves the inequality direction and every coefficient, exponent and term of the bound.",
+          "definitions": "Section 1 uses the canonical factorization n = ∏ pᵢ^{aᵢ}. Nat.totient counts relatively prime positive integers up to n. The quotient n / ∏ pᵢ equals ∏ pᵢ^{aᵢ−1}, so the Lean finite product for ψ multiplies by the paper’s ∏(pᵢ+1). ArithmeticFunction.sigma 1 is ∑_{d∣n} d, the product of prime-power geometric sums in the paper.",
+          "hypotheses": "The original ranges are universal integer n ≥ 2 and k ≥ 1. They impose neither primality nor an ordering hypothesis on the function values.",
+          "reviewer": "site-review-1czD8myx2JLoQSTIUFSc8TDzPWdt2htG7qXNTdOyCfg",
+          "scope": "This is the entire Conjecture 8 in §2. The author states a single weak inequality. At k = 1 it specializes to Theorem 6. Conjecture 9 has powers within the pairwise sums and a different right-hand side.",
+          "source_statement": "S. I. Dimitrov, arXiv:2606.12484v1, §2, Conjecture 8, display S2.Ex30–S2.Ex32."
+        },
+        "dependencies": "The frozen proposition imports Mathlib only. Mathlib supplies the totient, positive divisors and powers, primeFactors and finite products, natural division, casts and real arithmetic.",
+        "domains": "The admissible integers embed bijectively in ℕ with the same bounds. Arithmetic functions are computed on ℕ and their values and n are cast to ℝ. All divisions in the inequality are real. For the separate definition of ψ the natural quotient is exact because the product of distinct primes dividing n divides n.",
+        "evidence": {
+          "audit_sha256": "092e5469197cbe82ef7e20429116529cf2a902c2b9738616ef2559b5ac51d1ac",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1b390e6a1c3163e2fceec5f730a4ffd5307c28b93fd60dd95501f7c9c0b7aec8"
+        },
+        "nonvacuity": "For n ≥ 2 the three function values are positive. For n = 2 and k = 1 they are 1, 3 and 3, so x, y and z are 6, 12 and 12 and both sides are 19/12.",
+        "preparer": "site-publication-6f5fc1e2327767a9f4970fadde32beffce143e74",
+        "reviewer": "site-review-1czD8myx2JLoQSTIUFSc8TDzPWdt2htG7qXNTdOyCfg",
+        "source_sha256": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da",
+        "target_digest": "3b05348c5e9d80a82dd0861c9f9f5a077aeb01837ea731b1390d51bf8a1f7b78"
+      },
       "source": {
         "authors": [
           "S. I. Dimitrov"
@@ -34,7 +58,7 @@
         "revision": "6f5fc1e2327767a9f4970fadde32beffce143e74",
         "sha256": "04f61c806445c89098d13577b9ce77bd050e25608aee17ccb33888fa9fbd93da"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3b05348c5e9d80a82dd0861c9f9f5a077aeb01837ea731b1390d51bf8a1f7b78"
     }
   }
